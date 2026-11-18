@@ -14,7 +14,7 @@
 🌱 I’m currently learning **Advanced MERN Stack Development**
 
 👨‍💻 My portfolio:  
-https://suhayb.vercel.app
+https://suhaybdev.com
 
 📫 Contact me:  
 **suhaibmohammed425@gmail.com**
